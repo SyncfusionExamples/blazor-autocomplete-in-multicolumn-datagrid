@@ -2,6 +2,17 @@
 
 A Blazor WebAssembly sample that demonstrates the [Syncfusion Blazor AutoComplete](https://www.syncfusion.com/blazor-components/blazor-autocomplete) component displaying search suggestions in a multi-column layout. Instead of a traditional single-text suggestion list, matching records are shown with multiple fields arranged in a structured table, making it easier to identify and select the desired record.
 
+## Features
+
+- **MultiColumn ComboBox Integration** - Embeds the Syncfusion MultiColumn ComboBox as a custom editor within a DataGrid.
+- **Autocomplete Search** - Enables users to quickly search and filter records with built-in autocomplete functionality.
+- **Multi-Column Data Display** - Displays multiple fields in the dropdown, making it easier to identify and select records.
+- **Custom Grid Editing** - Demonstrates how to replace the default Grid editor with a MultiColumn ComboBox editor.
+- **Row Editing Support** - Allows users to edit Grid records using a rich dropdown experience.
+- **Data Binding** - Binds Grid and MultiColumn ComboBox components to a shared data source for seamless updates.
+- **Enhanced User Experience** - Improves data selection accuracy by presenting additional contextual information in the dropdown.
+- **Syncfusion DataGrid Integration** - Showcases interaction between the Syncfusion DataGrid and MultiColumn ComboBox components.
+
 ## Prerequisites
 
 * [.NET SDK 10.0](https://dotnet.microsoft.com/en-us/download/dotnet/10.0) or later
