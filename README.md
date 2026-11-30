@@ -11,7 +11,7 @@ A Blazor WebAssembly sample that demonstrates the [Syncfusion Blazor AutoComplet
 - **Row Editing Support** - Allows users to edit Grid records using a rich dropdown experience.
 - **Data Binding** - Binds Grid and MultiColumn ComboBox components to a shared data source for seamless updates.
 - **Enhanced User Experience** - Improves data selection accuracy by presenting additional contextual information in the dropdown.
-- **Syncfusion DataGrid Integration** - Showcases interaction between the Syncfusion DataGrid and MultiColumn ComboBox components.
+- **DataGrid Integration** - Showcases interaction between the Blazor DataGrid and MultiColumn ComboBox components.
 
 ## Prerequisites
 
