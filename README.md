@@ -47,11 +47,6 @@ dotnet run
 
 Open the URL displayed in the terminal after the application starts.
 
-## Project structure
-
-* `Pages/Home.razor` — the AutoComplete sample page with multi-column suggestion templates.
-* `DataModel/Product.cs` — the product data used to populate the AutoComplete suggestions.
-
 ## References
 
 **Documentation**: https://blazor.syncfusion.com/documentation/autocomplete/getting-started
